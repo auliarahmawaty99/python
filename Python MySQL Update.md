@@ -171,7 +171,7 @@ Spesifikasi penggunaan perintah `UPDATE`:
 - Library: MySQL Connector/Python.
 - Jenis operasi: Data Manipulation Language (DML).
 - Fungsi: Memperbarui record dalam tabel.
-    - Parameter: Nama kolom, nilai baru, dan kondisi pencarian.
+- Parameter: Nama kolom, nilai baru, dan kondisi pencarian.
 - Metode penyimpanan: `commit()`.
 
 ## Compatibility
