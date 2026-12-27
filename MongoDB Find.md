@@ -1,4 +1,3 @@
-
 ---
 date: 2026-12-27T17:46:00+07:00
 title: "Python – MongoDB Find"
